@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es6", // Phiên bản JS xuất ra
+    "module": "commonjs", // Kiểu module
+    "rootDir": "./src", // Thư mục gốc là toàn bộ project
+    "outDir": "./dist", // Thư mục chứa file JS biên dịch
+    "strict": true, // Bật kiểm tra chặt chẽ
+    "esModuleInterop": true, // Hỗ trợ import/export ES6
+    "forceConsistentCasingInFileNames": true // Tránh lỗi sai tên file
+  },
+  "include": [
+    "**/*.ts" // Quét tất cả file .ts trong mọi thư mục con
+  ],
+  "exclude": [
+    "dist", // Không quét thư mục dist
+    "node_modules" // Không quét thư viện
+  ]
+}
